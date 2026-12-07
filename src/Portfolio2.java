@@ -35,16 +35,16 @@ public class Portfolio2
             else if (choice == 3)
             {
                 System.out.print("Which team would you like to remove:");
-                String teamName = sc.nextLine();
+                /* String teamName = sc.nextLine();
 
-                if (Teams.remove(teamName))
+                for (int i = words.size() - 1; i >= 0; i--)
                 {
-                    System.out.println(teamName + " has been removed");
+                    if (words.get(i).length() > max)
+                    {
+                        words.remove(i);
+                    }
                 }
-                else
-                {
-                    System.out.println("Team not found");
-                }
+                */
             }
             else if (choice == 4)
             {
